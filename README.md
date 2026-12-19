@@ -19,7 +19,7 @@
 
 | 项目 | 说明 | 类型 |
 | :--- | :--- | :--- |
-| [**cx-study-helper**](https://github.com/fox1477977-lab/cx-study-helper) | 轻量无依赖的 Edge / Chrome MV3 扩展：学习通课程页原生 1x 自动播放、自动切下一视频与悬浮面板 | Extension |
+| [**cx-study-helper**](https://github.com/fox1477977-lab/cx-study-helper) | 轻量无依赖的 Edge / Chrome MV3 扩展：学习通课程页 1.5x 播放、自动切下一视频与悬浮面板 | Extension |
 | [**project-template**](https://github.com/fox1477977-lab/project-template) | 硬件与嵌入式开源项目标准骨架（含硬件/固件分层、Issue/PR 模板与 MIT 协议） | Template |
 | *待更新 · 硬件项目位* | *后续完成硬件设计或开源项目后可在此置顶展示* | Hardware |
 | *待更新 · 嵌入式项目位* | *预留用于放置完整软硬件复盘或毕设/竞赛作品* | Embedded |
